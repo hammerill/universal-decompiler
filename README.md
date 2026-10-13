@@ -1,3 +1,5 @@
+> I'm so dumb [rea](https://github.com/morluto/rea) exists already
+
 # universal-decompiler
 
 **Skills, the `ud` CLI and a shared knowledge base that let an AI coding agent take a binary you own (a PC
